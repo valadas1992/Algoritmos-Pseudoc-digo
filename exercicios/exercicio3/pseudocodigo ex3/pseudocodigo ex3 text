@@ -1,0 +1,16 @@
+Início
+  Leia valor_inicial
+  Leia valor_final
+
+  soma = 0
+  contador = 0
+
+  Para i de valor_inicial até valor_final
+      soma = soma + i
+      contador = contador + 1
+  FimPara
+
+  media = soma / contador
+
+  Escreva "A média dos valores é:", media
+Fim

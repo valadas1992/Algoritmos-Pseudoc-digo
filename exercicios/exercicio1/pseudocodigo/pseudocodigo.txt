@@ -1,0 +1,7 @@
+ Ler valor1
+  Ler valor2
+
+  Se valor1 > valor2 então
+     Escrever "O maior valor é", valor1
+  Senão
+     Escrever "O maior valor é", valor2

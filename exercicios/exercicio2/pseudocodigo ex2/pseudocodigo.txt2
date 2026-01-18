@@ -1,0 +1,15 @@
+Início
+  Escreva "Digite o primeiro valor:"
+  Leia valor1
+
+  Escreva "Digite o segundo valor:"
+  Leia valor2
+
+  Escreva "Digite o terceiro valor:"
+  Leia valor3
+
+  soma = valor1 + valor2 + valor3
+  media = soma / 3
+
+  Escreva "A média dos valores é:", media
+Fim

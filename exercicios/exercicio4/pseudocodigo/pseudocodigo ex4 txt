@@ -1,0 +1,16 @@
+Início
+  soma = 0
+  contador = 0
+
+  Leia numero
+  Enquanto numero >= 0
+      Se numero é par então
+          soma = soma + numero
+          contador = contador + 1
+      FimSe
+      Leia numero
+  FimEnquanto
+
+  media = soma / contador
+  Escreva "A média dos números pares é:", media
+Fim
